@@ -1,0 +1,8 @@
+
+{
+  "name": "老人吃药提醒器",
+  "description": "专为老年人设计的简单、清晰的吃药提醒应用。支持语音播报、大字体界面及用药记录跟踪。",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
